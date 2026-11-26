@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6d28d9">
+  <title>Shawon Online Shop</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    *{box-sizing:border-box}body{margin:0;font-family:Arial,'Noto Sans Bengali',sans-serif;background:#f7f5ff;color:#21163d}header{background:#6d28d9;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}header h1{margin:0;font-size:24px}.hero{padding:58px 6%;text-align:center;background:linear-gradient(135deg,#6d28d9,#a855f7);color:white}.hero h2{font-size:clamp(28px,5vw,48px);margin:0 0 12px}.hero p{font-size:18px}.btn{display:inline-block;background:#facc15;color:#24133f;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}.products{padding:32px 5%;max-width:1100px;margin:auto}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}.item{background:white;border-radius:14px;padding:20px;box-shadow:0 4px 18px #24133f12}.emoji{font-size:48px}.price{font-weight:bold;color:#6d28d9;font-size:20px}footer{text-align:center;padding:22px;background:#24133f;color:white}
+  </style>
+</head>
+<body>
+<header><h1>🛍️ Shawon Online Shop</h1><span>Shop Smart, Live Better</span></header>
+<section class="hero"><h2>সেরা পণ্য, সেরা দামে!</h2><p>আপনার পছন্দের পণ্য সহজেই খুঁজে নিন</p><a class="btn" href="#products">কেনাকাটা শুরু করুন</a></section>
+<main class="products" id="products"><h2>জনপ্রিয় পণ্যসমূহ</h2><div class="grid">
+<article class="item"><div class="emoji">🎧</div><h3>TWS Earbuds</h3><p class="price">৳ ১,৪৯৯</p><button class="btn" onclick="order('TWS Earbuds')">অর্ডার করুন</button></article>
+<article class="item"><div class="emoji">⌚</div><h3>Smart Watch</h3><p class="price">৳ ১,৯৯৯</p><button class="btn" onclick="order('Smart Watch')">অর্ডার করুন</button></article>
+<article class="item"><div class="emoji">📱</div><h3>Mobile Phone</h3><p class="price">৳ ১৪,৯৯৯</p><button class="btn" onclick="order('Mobile Phone')">অর্ডার করুন</button></article>
+<article class="item"><div class="emoji">👟</div><h3>Sports Shoes</h3><p class="price">৳ ১,৭৯৯</p><button class="btn" onclick="order('Sports Shoes')">অর্ডার করুন</button></article>
+</div><p id="message" aria-live="polite"></p><p><b>নোট:</b> এটি একটি ফ্রি স্টার্টার নমুনা। অর্ডার/পেমেন্ট চালু করতে আলাদা ব্যাকএন্ড বা অর্ডার ফর্ম যুক্ত করতে হবে।</p></main>
+<footer>© <span id="year"></span> Shawon Online Shop</footer>
+<script>function order(name){document.getElementById('message').textContent='আপনি '+name+' বেছে নিয়েছেন। অর্ডার নেওয়ার ব্যবস্থা এখনো যুক্ত করা হয়নি।'}document.getElementById('year').textContent=new Date().getFullYear();if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}</script>
+</body></html>
